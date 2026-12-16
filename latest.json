@@ -1,11 +1,11 @@
 {
-  "version": "0.6.2",
-  "notes": "Simple line icons in quick settings.",
-  "pub_date": "2026-12-16T08:52:11.274Z",
+  "version": "0.7.0",
+  "notes": "Shelf: clipboard history and share to phone over Wi-Fi.",
+  "pub_date": "2026-12-16T09:00:17.153Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbEx6dGpWSGhhbDBGVjN4VWNQV0czTnloYk9Jc2ZvWGZDdlBIZHI2M3I1UnpEVkhuRUg2TmVubElJQjY3bnRJRDBpYVBCQkhBV1FIbGV4Z3N2VFlib1llaDFRZDY0dXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDExMTMxCWZpbGU6TW9jaGkgTm90Y2hfMC42LjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4yCjM4UXhTd0w1QVFsWHY2eVMwbGNtd1liOFhhS3dtUldrTmVSY1VKYVRQV2FMV1Z4c2Z4aW8xMVlwUVVRV1lETGkwaUg1VWxUL2hFSzZBSzdURTZIU0J3PT0K",
-      "url": "https://raw.githubusercontent.com/sipasipaz/mochi-notch-releases/main/MochiNotch-0.6.2-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbEx6dGpWSGhhbDRBdC9RZW4vWnNzQnh0bTRFTFU2UFhHN1FiL1VUS3psUlArNnhHWFJHbko3ekNYQ3hGNE9WVVBTWWhoN3hQTG0vUjBNUlMza1hob0lNNHNsakgzU0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDExNjExCWZpbGU6TW9jaGkgTm90Y2hfMC43LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4wCnlPSEc1ZTVFd0hhWmRuSkl3WVF6S21Yck41Y29tM1JYU2FkQjhTSm1QUGZUSE8wdHRWL0hWVUVNK0dQVElCL0xLSytab3FVQUxORkV5ei9CaStCTENRPT0K",
+      "url": "https://raw.githubusercontent.com/sipasipaz/mochi-notch-releases/main/MochiNotch-0.7.0-setup.exe"
     }
   }
 }
