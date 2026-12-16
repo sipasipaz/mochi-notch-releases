@@ -1,11 +1,11 @@
 {
-  "version": "0.7.0",
-  "notes": "Shelf: clipboard history and share to phone over Wi-Fi.",
-  "pub_date": "2026-12-16T09:00:17.153Z",
+  "version": "0.8.0",
+  "notes": "Clipboard images and pinning, rolling lyrics, copy text from screen, notch look settings, color picker, converter, Do Not Disturb, Night light, battery alerts, window snap.",
+  "pub_date": "2026-12-16T09:35:32.558Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbEx6dGpWSGhhbDRBdC9RZW4vWnNzQnh0bTRFTFU2UFhHN1FiL1VUS3psUlArNnhHWFJHbko3ekNYQ3hGNE9WVVBTWWhoN3hQTG0vUjBNUlMza1hob0lNNHNsakgzU0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDExNjExCWZpbGU6TW9jaGkgTm90Y2hfMC43LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4wCnlPSEc1ZTVFd0hhWmRuSkl3WVF6S21Yck41Y29tM1JYU2FkQjhTSm1QUGZUSE8wdHRWL0hWVUVNK0dQVElCL0xLSytab3FVQUxORkV5ei9CaStCTENRPT0K",
-      "url": "https://raw.githubusercontent.com/sipasipaz/mochi-notch-releases/main/MochiNotch-0.7.0-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbEx6dGpWSGhhbDNKakMyRHBSWmF5Z2Iwc3JROEpRR3BmRXFKQlRiU2xlcGZjNlpmSXZONWdzVXl1MnRiN2hOVUF3STdKTE1NV3FlTm9NbkhJS0tnR0d6ME90MjNpOXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDEzNzI3CWZpbGU6TW9jaGkgTm90Y2hfMC44LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOC4wCldJNlQ3S3dVQ3MvOHBaT09WWkpMemx1azEvZWZ1RzVFZWhjdXNzaGFzdkJybmNYbXFTUGc2dWNMQmUxMkJUaHd4eUxhNURYUVYyVnN1RE5pa1UvekJ3PT0K",
+      "url": "https://raw.githubusercontent.com/sipasipaz/mochi-notch-releases/main/MochiNotch-0.8.0-setup.exe"
     }
   }
 }
